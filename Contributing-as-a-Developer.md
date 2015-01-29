@@ -5,7 +5,7 @@ MEDAPulse is a Rails 4.1 web app with an Angular/Pure CSS frontend. It's powered
 Staging URL: [staging.medpulse.org](staging.medapulse.org)
 Master URL: [www.medapulse.org](www.medapulse.org) 
 
-1. Email developers@medapulse.org to request access to the private environment variables for Twilio, Sendgrid and New Relic. You will also be granted access to the [MEDAPulse Trello board](https://trello.com/b/yFTcBkO5/medapulsev2) with requested features and bugs. 
+1. Email developers[at]medapulse.org to request access to the private environment variables for Twilio, Sendgrid and New Relic. You will also be granted access to the [MEDAPulse Trello board](https://trello.com/b/yFTcBkO5/medapulsev2) with requested features and bugs. 
 
 2. Choose a feature to work on and move the Trello card to __In Progress__ and assign the task to yourself. 
 
