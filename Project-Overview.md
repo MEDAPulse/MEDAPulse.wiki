@@ -1,0 +1,5 @@
+The MEDAPulse project was started at San Francisco’s first financial empowerment hackathon, SF Smart Money Hackathon, in June 2014, then went on to win the national hackathon in August 2014. We are pushing the project forward with the ambitious goal of any non-profit being able to roll their own version of the app.
+
+MEDAPulse [www.medapulse.org](www.medapulse.org), in partnership with non-profit Mission Economic Development Agency ([MEDA](http://medasf.org/)), is a Rails app that helps financial counselors better engage with their clients by moving them from their standard paper action plans to a secure web based texting platform. The app has been featured in Techcrunch, PRNet and in January 2015, was presented to the National Coalition of Financial Empowerment conference.
+
+All of the developers working on the project are volunteering their time. 
