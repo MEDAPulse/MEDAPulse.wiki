@@ -2,8 +2,9 @@ Thanks for offering your skills to MEDAPulse. Here are the instructions you will
 
 MEDAPulse is a Rails 4.1 web app with an Angular/Pure CSS frontend. It's powered by Twilio (text messaging) and Sendgrid (email). It is hosted on Ninefold. 
 
-Staging URL: [staging.medpulse.org](staging.medapulse.org)
-Master URL: [www.medapulse.org](www.medapulse.org) 
+Staging URL: [http://staging.medapulse.org/](http://staging.medapulse.org/)
+
+Master URL: [http://medapulse.org/](http://medapulse.org/)
 
 1. Email developers[at]medapulse.org to request access to the private environment variables for Twilio, Sendgrid and New Relic. You will also be granted access to the [MEDAPulse Trello board](https://trello.com/b/yFTcBkO5/medapulsev2) with requested features and bugs. 
 
@@ -47,4 +48,4 @@ Master URL: [www.medapulse.org](www.medapulse.org)
     	
     You can now get to work on the next feature. 
 
-9. Since MEDAPulse is deployed on [Ninefold](www.ninefold.com), when your pull request is accepted into the staging branch, it will automatically redeploy the app on Ninefold. You can view your new feature at [staging.medapulse.org](staging.medapulse.org). Thanks for your help!
+9. Since MEDAPulse is deployed on [Ninefold](https://ninefold.com/), when your pull request is accepted into the staging branch, it will automatically redeploy the app on Ninefold. You can view your new feature at [http://staging.medapulse.org/](http://staging.medapulse.org/). Thanks for your help!
