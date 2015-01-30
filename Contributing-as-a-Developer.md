@@ -1,6 +1,6 @@
 Thanks for offering your skills to MEDAPulse. Here are the instructions you will need to get started with working on MEDAPulse locally on your machine.
 
-MEDAPulse is a Rails 4.1 web app with an Angular/Pure CSS frontend. It's powered by Twilio (text messaging) and Sendgrid (email). It is hosted on Ninefold. 
+MEDAPulse is a Rails 4.1 web app with an Angular/Pure CSS frontend and a Postgres 9.2 database. It's powered by Twilio (text messaging) and Sendgrid (email). It is hosted on Ninefold. 
 
 Staging URL: [http://staging.medapulse.org/](http://staging.medapulse.org/)
 
@@ -23,6 +23,8 @@ Master URL: [http://medapulse.org/](http://medapulse.org/)
     	$ git checkout -b staging
     	$ git pull origin staging
     	$ bundle install 
+        $ rake db:create
+        $ rake db:migrate
 
 5. Checkout a new feature branch 
 
